@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday! ❤️</title>
+    <style>
+        /* --- CSS STYLES --- */
+        :root {
+            --primary: #ff8fa3;
+            --secondary: #fff0f3;
+            --text: #590d22;
+            --accent: #ff4d6d;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--secondary);
+            color: var(--text);
+            overflow-x: hidden;
+        }
+
+        /* Hero Section */
+        header {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            background: linear-gradient(135deg, #fff0f3 0%, #ffccd5 100%);
+            position: relative;
+        }
+
+        h1 {
+            font-size: 4rem;
+            color: var(--accent);
+            margin-bottom: 10px;
+            animation: bounce 2s infinite;
+        }
+
+        p.subtitle {
+            font-size: 1.5rem;
+            opacity: 0.8;
+        }
+
+        /* The Message Card */
+        .message-section {
+            padding: 50px 20px;
+            display: flex;
+            justify-content: center;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(10px);
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(255, 77, 109, 0.2);
+            max-width: 600px;
+            text-align: center;
+            border: 2px solid white;
+        }
+
+        /* Photo Gallery */
+        .gallery-section {
+            padding: 50px 20px;
+            text-align: center;
+        }
+
+        .gallery-title {
+            font-size: 2.5rem;
+            margin-bottom: 30px;
+            color: var(--accent);
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+            padding: 0 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .photo-frame {
+            position: relative;
+            overflow: hidden;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+            cursor: pointer;
+            aspect-ratio: 3/4; /* Makes photos look like portraits */
+        }
+
+        .photo-frame:hover {
+            transform: scale(1.03);
+        }
+
+        .photo-frame img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        /* Floating Hearts Animation */
+        .heart {
+            position: absolute;
+            color: var(--accent);
+            animation: float 6s linear infinite;
+            top: -10vh;
+            z-index: 0;
+            opacity: 0.6;
+        }
+
+        @keyframes bounce {
+            0%, 20%, 50%, 80%, 100% {transform: translateY(0);}
+            40% {transform: translateY(-20px);}
+            60% {transform: translateY(-10px);}
+        }
+
+        @keyframes float {
+            0% { transform: translateY(110vh) scale(0); opacity: 0; }
+            50% { opacity: 1; }
+            100% { transform: translateY(-10vh) scale(1); opacity: 0; }
+        }
+
+        button {
+            margin-top: 20px;
+            padding: 15px 30px;
+            background-color: var(--accent);
+            color: white;
+            border: none;
+            border-radius: 50px;
+            font-size: 1.2rem;
+            cursor: pointer;
+            transition: background 0.3s;
+            box-shadow: 0 5px 15px rgba(255, 77, 109, 0.4);
+        }
+
+        button:hover {
+            background-color: #d90429;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div id="hearts-container"></div>
+        <h1>Happy Birthday Tay! 🎉</h1>
+        <p class="subtitle">“Happy 23rd birthday, Tay. From today onward, may you enjoy many beautiful moments with me and achieve great success and wealth.”</p>
+        <button onclick="playMusic()">Click for a surprise 🎵</button>
+    </header>
+
+    <section class="message-section">
+        <div class="card">
+            <h2>My Dearest,</h2>
+            <p>
+                မွေးနေ့မှစ အစစရာရာအကုန်အဆင်ပြေပြီး ကြံတိုင်းအောင်လုပ်တိုင်းဖြစ် ပြီး ကျန်း"မာ"နဲ့ နောက်မွေးနေ့တိုင်းကိုဖြတ်သန်းနိုင်ပါစေ
+            </p>
+            <p><strong>ဆိုးတာရစ်တာလေးတော့လျော့ပေါ့ပေးလေနော့😗 ❤️</strong></p>
+        </div>
+    </section>
+
+    <section class="gallery-section">
+        <h2 class="gallery-title">Birthday Princess 💝👸</h2>
+        <div class="gallery-grid">
+            <div class="photo-frame"><img src="pic1.png" alt="Cute Photo 1"></div>
+            <div class="photo-frame"><img src="pic2.jpg" alt="Cute Photo 2"></div>
+            <div class="photo-frame"><img src="pic3.jpg" alt="Cute Photo 3"></div>
+            <div class="photo-frame"><img src="pic4.jpg" alt="Cute Photo 4"></div>
+            <div class="photo-frame"><img src="pic5.jpg" alt="Cute Photo 5"></div>
+            <div class="photo-frame"><img src="pic6.jpg" alt="Cute Photo 6"></div>
+        </div>
+    </section>
+
+    <footer style="text-align: center; padding: 20px; color: var(--text);">
+        <p>Made with ❤️ by XueXue</p>
+    </footer>
+
+    <audio id="bgMusic" loop>
+        <source src="HBD.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <script>
+        // --- JAVASCRIPT LOGIC ---
+
+        // 1. Music Player
+        function playMusic() {
+            var audio = document.getElementById("bgMusic");
+            audio.play();
+            launchConfetti();
+            alert("Happy Birthday Baby! Enjoy your special page. ❤️");
+        }
+
+        // 2. Confetti Effect
+        function launchConfetti() {
+            var duration = 3 * 1000;
+            var animationEnd = Date.now() + duration;
+            var defaults = { startVelocity: 30, spread: 360, ticks: 60, zIndex: 0 };
+
+            var interval = setInterval(function() {
+                var timeLeft = animationEnd - Date.now();
+
+                if (timeLeft <= 0) {
+                    return clearInterval(interval);
+                }
+
+                var particleCount = 50 * (timeLeft / duration);
+                confetti(Object.assign({}, defaults, { particleCount, origin: { x: randomInRange(0.1, 0.3), y: Math.random() - 0.2 } }));
+                confetti(Object.assign({}, defaults, { particleCount, origin: { x: randomInRange(0.7, 0.9), y: Math.random() - 0.2 } }));
+            }, 250);
+        }
+
+        function randomInRange(min, max) {
+            return Math.random() * (max - min) + min;
+        }
+
+        // 3. Floating Hearts Background
+        function createHearts() {
+            const container = document.getElementById('hearts-container');
+            for(let i=0; i<15; i++) {
+                let heart = document.createElement('div');
+                heart.innerHTML = '❤';
+                heart.className = 'heart';
+                heart.style.left = Math.random() * 100 + 'vw';
+                heart.style.animationDuration = (Math.random() * 3 + 2) + 's';
+                heart.style.fontSize = (Math.random() * 20 + 10) + 'px';
+                container.appendChild(heart);
+            }
+        }
+
+        // Initialize
+        createHearts();
+    </script>
+</body>
+</html>
